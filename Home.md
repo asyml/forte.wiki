@@ -4,6 +4,7 @@ Welcome to the forte wiki!
 1. Chaining processors
 1. Write your own reader and simple processors
 1. Play with the result
+1. [Play with a NER pipeline](https://github.com/asyml/forte/blob/master/examples/ner/main_predict.ipynb)
 
 # Intermediate Tutorials
 1. Build your application ontology
