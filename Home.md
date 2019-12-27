@@ -10,6 +10,7 @@ Welcome to the forte wiki!
 1. Build your application ontology
 1. Get data from indexer
 1. Data feed and training loop
+1. Serialization
 
 # Advanced Tutorials
 1. Advanced Information Retrieval support
