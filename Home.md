@@ -7,7 +7,7 @@ Welcome to the forte wiki!
 1. [Play with a NER pipeline](https://github.com/asyml/forte/blob/master/examples/ner/main_predict.ipynb)
 
 # Intermediate Tutorials
-1. Build your application ontology
+1. [Build your application ontology](https://github.com/asyml/forte/blob/master/docs/ontology_generation.md)
 1. Get data from indexer
 1. Data feed and training loop
 1. Serialization
