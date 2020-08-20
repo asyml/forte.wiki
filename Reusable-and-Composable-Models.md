@@ -1,1 +1,1 @@
-Reusable and COmposable Models
+Reusable and Composable Models
