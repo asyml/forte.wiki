@@ -1,8 +1,8 @@
 Welcome to the forte wiki!
 
 # Quick Start Tutorials
-1. Chaining processors
-1. Write your own reader and simple processors
+1. Write your own reader 
+1. Write simple processors and chaining processors
 1. Play with the result
 1. [Play with a NER pipeline](https://github.com/asyml/forte/blob/master/examples/ner/main_predict.ipynb)
 
