@@ -20,4 +20,4 @@ Welcome to the forte wiki!
 
 # Projects and Reports
 1. [EMNLP 2020 Demo](https://drive.google.com/file/d/1WZmQ_SXd9liHhoXgzk5g6jChOgNaFG5r/view?usp=sharing)
-2. [Model Data Interface](https://drive.google.com/file/d/1WZmQ_SXd9liHhoXgzk5g6jChOgNaFG5r/view?usp=sharing)
+2. [Reusable Model Data Interface Design](https://drive.google.com/file/d/1WZmQ_SXd9liHhoXgzk5g6jChOgNaFG5r/view?usp=sharing)
