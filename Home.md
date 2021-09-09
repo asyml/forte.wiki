@@ -19,6 +19,6 @@ Welcome to the forte wiki!
 1. Build an end-to-end chatbot
 
 # Projects and Reports
-1. [EMNLP 2020 Demo](https://drive.google.com/file/d/1WZmQ_SXd9liHhoXgzk5g6jChOgNaFG5r/view?usp=sharing)
+1. [EMNLP 2020 Demo](https://aclanthology.org/2020.emnlp-demos.26.pdf)
 2. [Reusable Model Data Interface Design (CMU MIIS Capstone 2020)](https://drive.google.com/file/d/1WZmQ_SXd9liHhoXgzk5g6jChOgNaFG5r/view?usp=sharing)
 3. [Data Augmentation (CMU MIIS Capstone 2020)](https://drive.google.com/file/d/1XDs8Q1VWaD8qcUU91rXEkqAbKcu2R7zE/view?usp=sharing)
